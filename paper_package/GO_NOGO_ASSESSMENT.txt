@@ -1,0 +1,19 @@
+DCCR-Net Paper Package - Integrity Assessment
+==================================================
+
+Assessment: CONDITIONAL GO
+
+Reason: mCE gap=0.1405 (≥0.08 ✓) but oracle gap=-0.0779 (<0.05 ✗). mCE improvement is strong; FiLM conditioning signal is weak. Frame as: three-stage training protocol is the primary contribution; DCM+FiLM provides interpretability and marginal further gain.
+
+mCE gap vs AugMix: 0.1405
+Oracle gap vs AugMix: -0.0779
+DCM type accuracy: 0.9103
+Ablation confirms components: False
+
+GO criteria:
+  [✓] mCE gap ≥ 8 points vs AugMix
+  [✗] Oracle gap ≥ 5 points (conditioning helps)
+
+Warnings:
+  - CURE-TSR: using synthetic substitute (institutional access required)
+  - BTSD: not available (download endpoint offline)

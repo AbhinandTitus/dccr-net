@@ -1,0 +1,15 @@
+{
+  "phase": 6,
+  "status": "COMPLETE",
+  "outputs": [
+    "clean_results.json",
+    "gtsrb_c_results.json",
+    "oracle_results.json",
+    "dcm_accuracy.json",
+    "cure_tsr_results.json",
+    "btsd_results.json",
+    "calibration_results.json",
+    "efficiency.json",
+    "memo_results.json"
+  ]
+}

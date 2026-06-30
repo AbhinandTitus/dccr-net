@@ -1,0 +1,16 @@
+Corruption,AugMix,SE-ResNet50,DCCR-Net (proposed)
+gaussian_noise,0.6534,0.5770,0.8163
+shot_noise,0.7588,0.6794,0.8721
+impulse_noise,0.6567,0.5542,0.8346
+defocus_blur,0.7371,0.7283,0.7881
+glass_blur,0.7531,0.7568,0.8102
+motion_blur,0.8493,0.8652,0.8952
+zoom_blur,0.9804,0.9837,0.9880
+snow,0.6582,0.7093,0.7797
+frost,0.6979,0.7021,0.7526
+fog,0.5687,0.5713,0.4778
+brightness,0.9717,0.9627,0.9684
+contrast,0.9658,0.9705,0.9584
+elastic_transform,0.7196,0.7025,0.7876
+pixelate,0.9473,0.9329,0.9778
+jpeg_compression,0.9297,0.9292,0.9336

@@ -1,0 +1,8 @@
+{
+  "phase": 2,
+  "status": "COMPLETE",
+  "gtsrb_train_count": 26640,
+  "gtsrb_test_count": 12630,
+  "btsd_available": false,
+  "cure_tsr_synthetic": true
+}

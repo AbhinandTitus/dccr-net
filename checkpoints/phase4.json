@@ -1,0 +1,13 @@
+{
+  "phase": 4,
+  "status": "COMPLETE",
+  "models": [
+    "ResNet50Baseline",
+    "SEResNet50",
+    "DCCRResNet50",
+    "DCCRResNet50_NoDCM",
+    "DCCRResNet50_NoDCCR",
+    "DCCRResNet50_stage2_only",
+    "DCCRResNet50_stage3_only"
+  ]
+}

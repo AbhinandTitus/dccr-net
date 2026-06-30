@@ -1,0 +1,5 @@
+Model,Params(M),Inference(ms/img),Clean Acc,mCE
+Baseline (clean),23.6,4.64,0.9839,1.0000
+AugMix,23.6,4.73,0.9879,0.6584
+SE-ResNet50,23.8,5.20,0.9888,0.6686
+DCCR-Net (proposed),25.0,5.51,0.9907,0.5179

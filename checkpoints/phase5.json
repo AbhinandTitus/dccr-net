@@ -1,0 +1,59 @@
+{
+  "phase": 5,
+  "status": "COMPLETE",
+  "models": {
+    "dccr_stage3_only": {
+      "val_acc": 0.7640449438202247,
+      "path": "trained_models/dccr_stage3_only.pth"
+    },
+    "baseline_clean": {
+      "val_acc": 0.9917602996254682,
+      "path": "trained_models/baseline_clean.pth"
+    },
+    "dccr_lambda_0.1": {
+      "val_acc": 0.7640449438202247,
+      "path": "trained_models/dccr_lambda_0.1.pth"
+    },
+    "dccr_no_dcm": {
+      "val_acc": 0.7640449438202247,
+      "path": "trained_models/dccr_no_dcm.pth"
+    },
+    "baseline_augmax": {
+      "val_acc": 0.9958801498127341,
+      "path": "trained_models/baseline_augmax.pth"
+    },
+    "dccr_proposed": {
+      "val_acc": 0.7640449438202247,
+      "path": "trained_models/dccr_proposed.pth"
+    },
+    "dccr_no_dcl": {
+      "val_acc": 0.7640449438202247,
+      "path": "trained_models/dccr_no_dcl.pth"
+    },
+    "baseline_augmix": {
+      "val_acc": 0.9919475655430712,
+      "path": "trained_models/baseline_augmix.pth"
+    },
+    "dccr_lambda_0.3": {
+      "val_acc": 0.7640449438202247,
+      "path": "trained_models/dccr_lambda_0.3.pth"
+    },
+    "dccr_stage2_only": {
+      "val_acc": 0.7640449438202247,
+      "path": "trained_models/dccr_stage2_only.pth"
+    },
+    "se_resnet50_augmix": {
+      "val_acc": 0.9891385767790262,
+      "path": "trained_models/se_resnet50_augmix.pth"
+    },
+    "dcm_only": {
+      "val_acc": 0.7640449438202247,
+      "path": "trained_models/dcm_only.pth"
+    },
+    "dccr_lambda_1.0": {
+      "val_acc": 0.7640449438202247,
+      "path": "trained_models/dccr_lambda_1.0.pth"
+    }
+  },
+  "total_models": 13
+}

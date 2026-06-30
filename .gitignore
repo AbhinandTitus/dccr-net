@@ -1,0 +1,43 @@
+# === Large data and model files ===
+data/
+venv/
+trained_models/
+
+# === Python cache ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# === Large log files (keep CSVs, ignore .log) ===
+logs/*.log
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb
+
+# === OS / editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Claude internal ===
+.claude/
+
+# === Old prompt/agent files ===
+dccr_agent_prompt.txt
+dccr_final_fix_prompt.txt
+dccr_fix_prompt.txt
+dccr_v4_complete_fix.txt
+diagnostic_dcm.py
+
+# === Temp ===
+*.tmp
+*.bak

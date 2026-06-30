@@ -1,0 +1,18 @@
+{
+  "baseline_clean": {
+    "params_M": 23.596139,
+    "inference_ms": 4.641471700015245
+  },
+  "baseline_augmix": {
+    "params_M": 23.596139,
+    "inference_ms": 4.725966709956992
+  },
+  "se_resnet50_augmix": {
+    "params_M": 23.761611,
+    "inference_ms": 5.19952139002271
+  },
+  "dccr_proposed": {
+    "params_M": 25.049788,
+    "inference_ms": 5.512186889973236
+  }
+}

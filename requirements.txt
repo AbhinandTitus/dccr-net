@@ -1,0 +1,19 @@
+# DCCR-Net dependencies
+# Python 3.10+ recommended
+# Install with: pip install -r requirements.txt
+#
+# Note: torch/torchvision below target CUDA 12.1.
+# CPU-only: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# Other CUDA: see https://pytorch.org/get-started/locally/
+
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.2.6
+Pillow>=10.0.0
+pandas==2.3.3
+matplotlib==3.10.8
+seaborn==0.13.2
+scipy==1.15.3
+scikit-image==0.25.2
+scikit-learn==1.7.2
+imagecorruptions==1.1.2

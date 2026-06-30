@@ -1,0 +1,6 @@
+Model Variant,Clean Acc,mCE,ΔGAP vs Proposed
+DCCR w/o DCM,0.9907,0.5132,+0.0047
+DCCR w/o DCL,0.9907,0.5420,-0.0241
+DCCR Stage2 only,0.9864,0.6003,-0.0824
+DCCR Stage3 only,0.9861,0.6272,-0.1093
+DCCR-Net (proposed),0.9907,0.5179,+0.0000

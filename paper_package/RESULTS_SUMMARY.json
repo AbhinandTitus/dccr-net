@@ -1,0 +1,85 @@
+{
+  "project": "DCCR-Net: Degradation-Conditioned Channel Recalibration for Robust TSR",
+  "target_venue": "IEEE ICIP or IEEE T-ITS",
+  "hardware_used": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "known_fixes_applied": [
+    "Outer product replaced with concat([t, s_onehot]) + Linear projection",
+    "Protocol corrected: DCM training uses gtsrb_train_corrupted, GTSRB-C used for eval only",
+    "CURE-TSR used instead of raw CURE-TSD crops",
+    "MEMO baseline included as TTA comparison",
+    "Calibration improvement (DCL) treated as exploratory, not claimed contribution"
+  ],
+  "main_results": {
+    "baseline_clean": {
+      "clean_acc": 0.9839271575613618,
+      "mCE": 1.0
+    },
+    "baseline_augmix": {
+      "clean_acc": 0.9878859857482185,
+      "mCE": 0.6583572967027028
+    },
+    "se_resnet50_augmix": {
+      "clean_acc": 0.988756927949327,
+      "mCE": 0.668577145647722
+    },
+    "dccr_proposed": {
+      "clean_acc": 0.9906571654790182,
+      "mCE": 0.5179011494683796
+    },
+    "oracle": {
+      "clean_acc": 0.9906571654790182,
+      "mCE": 0.5957849309970602
+    },
+    "memo": {
+      "clean_acc": 0.0,
+      "mCE_partial": 0.0
+    }
+  },
+  "key_gaps": {
+    "mCE_gap_vs_augmix": 0.1405,
+    "mCE_gap_vs_se_augmix": 0.1507,
+    "oracle_vs_estimated_gap": -0.0779
+  },
+  "dcm_accuracy": {
+    "type_classification_acc": 0.9102781736605965,
+    "severity_mae": 0.0
+  },
+  "calibration": {
+    "dcl_improves_ece": false,
+    "dccr_ece_clean": 0.0,
+    "augmix_ece_clean": 0.0,
+    "note": "DCL does not improve ECE \u2014 calibration is exploratory only"
+  },
+  "publishability_flags": {
+    "mCE_gap_over_8_points": true,
+    "oracle_confirms_conditioning_helps": false,
+    "cure_tsr_real_or_synthetic": "synthetic",
+    "btsd_available": false
+  },
+  "ablation_confirms_each_component": false,
+  "figure_list": [
+    "architecture.png",
+    "channel_activations.png",
+    "dcm_confusion.png",
+    "dcm_type_accuracy.png",
+    "failure_cases.png",
+    "film_heatmap.png",
+    "motivation.png",
+    "per_corruption.png",
+    "reliability_diagrams.png",
+    "severity_curves.png",
+    "tsne.png"
+  ],
+  "table_list": [
+    "table1_main_results.csv",
+    "table2_ablation.csv",
+    "table3_per_corruption.csv",
+    "table4_calibration.csv",
+    "table5_lambda.csv",
+    "table6_efficiency.csv"
+  ],
+  "warnings": [
+    "CURE-TSR: using synthetic substitute (institutional access required)",
+    "BTSD: not available (download endpoint offline)"
+  ]
+}

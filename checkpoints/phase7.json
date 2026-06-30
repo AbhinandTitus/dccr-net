@@ -1,0 +1,26 @@
+{
+  "phase": 7,
+  "status": "COMPLETE",
+  "figures": [
+    "motivation.png",
+    "architecture.png",
+    "channel_activations.png",
+    "tsne.png",
+    "per_corruption.png",
+    "severity_curves.png",
+    "dcm_confusion.png",
+    "reliability_diagrams.png",
+    "failure_cases.png",
+    "film_heatmap.png"
+  ],
+  "tables": [
+    "table1_main_results.csv",
+    "table2_ablation.csv",
+    "table3_per_corruption.csv",
+    "table4_calibration.csv",
+    "table5_lambda.csv",
+    "table6_efficiency.csv"
+  ],
+  "fig_count": 11,
+  "tbl_count": 6
+}
